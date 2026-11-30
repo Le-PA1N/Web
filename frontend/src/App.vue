@@ -5,7 +5,6 @@ interface Note {
     id: number;
     title: string;
     content: string;
-    is_done: boolean;
     created_at: string;
 }
 
@@ -43,7 +42,6 @@ onMounted(async () => {
             <li v-for="note in notes" :key="note.id" class="note-card">
                 <strong>{{ note.title }}</strong>
                 <p>{{ note.content }}</p>
-                <span>{{ note.is_done ? "Виконано" : "Не виконано" }}</span>
             </li>
         </ul>
     </main>
