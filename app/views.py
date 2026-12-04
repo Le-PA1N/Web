@@ -11,8 +11,13 @@ def note_list(request):
         "id",
         "title",
         "content",
-        "is_done",
         "created_at",
     )
 
     return JsonResponse({"notes": list(notes)}, status=200)
+
+
+def app_home(request):
+    from django.http import HttpResponse
+
+    return HttpResponse("Dang")
